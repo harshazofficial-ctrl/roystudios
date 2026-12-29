@@ -64,13 +64,13 @@ p{margin:0 0 1em;max-width:66ch}
 .links a:hover,.links a.on{color:var(--gold2)}
 .links a.navcta{border:1px solid var(--gold);color:var(--gold2);margin-left:6px}
 .menu{display:none;margin-left:auto;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:rgba(0,0,0,.4);color:var(--ink);font-size:20px;cursor:pointer}
-@media(max-width:1320px){.menu{display:block}.links{display:none;position:fixed;inset:72px 12px auto;flex-direction:column;background:rgba(10,10,14,.97);border:1px solid var(--line);border-radius:16px;padding:12px}.links.open{display:flex}.links a{font-size:18px;padding:14px}}
+@media(max-width:1400px){.menu{display:block}.links{display:none;position:fixed;inset:72px 12px auto;flex-direction:column;background:rgba(10,10,14,.97);border:1px solid var(--line);border-radius:16px;padding:12px}.links.open{display:flex}.links a{font-size:18px;padding:14px}}
 </style>
 <div class="curtain" aria-hidden="true"><span>ROY STUDIOS</span></div>
 <header class="nav" id="nav">
   <a class="logo" href="#home" aria-label="Roy Studios home">ROY <small>STUDIOS</small></a>
   <nav class="links" id="links" aria-label="Main">
-    <a href="#ai-studio">AI Studio</a><a href="#design-studio">Design Studio</a><a href="#branding-house">Branding House</a><a href="#hybrid">Hybrid Filmmaking</a><a href="#works">Works</a><a href="#pipeline">In development</a><a href="#about">About</a><a href="#clients">Clients</a><a href="#contact" class="navcta">Start a project</a>
+    <a href="#ai-studio">AI Studio</a><a href="#design-studio">Design Studio</a><a href="#branding-house">Branding House</a><a href="#hybrid">Hybrid Filmmaking</a><a href="#medical">Medical</a><a href="#works">Works</a><a href="#pipeline">In development</a><a href="#about">About</a><a href="#clients">Clients</a><a href="#contact" class="navcta">Start a project</a>
   </nav>
   <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false">☰</button>
 </header>
@@ -372,6 +372,60 @@ p{margin:0 0 1em;max-width:66ch}
  </div></div>
 </section>
 
+<!-- ================= MEDICAL ================= -->
+<style>
+.mreels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px}
+.mreel{display:block;text-decoration:none;color:inherit}
+.mreel .pic{position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;transition:border-color .4s}
+.mreel:hover .pic{border-color:var(--ac)}
+.mreel img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s}
+.mreel:hover img{transform:scale(1.05)}
+.mreel .pic::after{content:"";position:absolute;inset:auto 0 0;height:45%;background:linear-gradient(transparent,rgba(7,7,10,.75))}
+.mreel .go{position:absolute;left:14px;bottom:14px;z-index:2;width:52px;height:52px;border-radius:50%;background:var(--ac);display:grid;place-items:center}
+.mreel .go::after{content:"";border-left:15px solid #07131f;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
+.mreel .len{position:absolute;right:14px;bottom:28px;z-index:2;font:700 14px/1 Manrope,sans-serif;color:#fff}
+.mreel h3{font-size:20px;margin-top:14px}.mreel .k{color:var(--mute);font-size:14px;margin-top:4px;display:block}
+#medsites{grid-template-columns:repeat(2,minmax(0,1fr))}
+[data-r=medical] .site:hover{border-color:var(--ac)}[data-r=medical] .site .go{color:var(--ac)}
+[data-r=medical] .dhero{min-height:min(78svh,720px)}[data-r=medical] .dhero .btn:not(.ghost),[data-r=medical] .cta .btn:not(.ghost){color:#07131f;background:var(--ac);border-color:var(--ac)}
+@media(max-width:900px){.mreels{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
+@media(max-width:640px){#medsites{grid-template-columns:1fr}.mreel h3{font-size:17px}.mreel .k{font-size:13px}}
+</style>
+<section class="page" data-r="medical" hidden style="--ac:#86c5ff">
+ <div class="dhero" id="medhero"><div class="in">
+  <span class="tag">For hospitals, clinics and doctors</span>
+  <h1>Medical</h1>
+  <p>Reels that show patients what words can't, and websites and apps they can find their way around. Medical content with a film studio's eye.</p>
+  <div class="row"><a class="btn" role="button" tabindex="0" data-vid="videos/joy-reel-1.mp4#v">▶ Play a medical reel</a><a class="btn ghost" href="#contact" data-div="Not sure yet" data-ptype="Hospital or clinic">Talk to us</a></div>
+ </div></div>
+ <div class="band"><div class="wrap">
+  <div class="stackhd rv"><h2>Medical reels</h2><p class="lede" style="margin:0">From our monthly programme for Joy Hospitals, a gynaecologist-led hospital. Tap any reel to play it.</p></div>
+  <div class="mreels" id="medreels"></div>
+ </div></div>
+ <div class="band" style="padding-top:0"><div class="wrap">
+  <div class="stackhd rv"><h2>Healthcare websites and apps</h2><p class="lede" style="margin:0">Designed and built by Roy Design Studio. Open either one.</p></div>
+  <div class="sites" id="medsites"></div>
+ </div></div>
+ <div class="band" style="padding-top:0"><div class="wrap"><h2 class="rv">What we make for hospitals</h2><div class="svc rv">
+  <div><h3>Medical 3D animation</h3><p>What happens inside the body, shown in cinematic 3D that patients can follow.</p></div>
+  <div><h3>Doctor-led education</h3><p>Your doctor explains one topic at a time, in a short reel.</p></div>
+  <div><h3>Awareness reels</h3><p>The health topics your patients ask about, planned month by month.</p></div>
+  <div><h3>Festival and event reels</h3><p>Greetings that carry your hospital's own message.</p></div>
+  <div><h3>Hospital and clinic websites</h3><p>Your services, doctors and patient guides, clear on a phone.</p></div>
+  <div><h3>Health apps</h3><p>Records, reminders and tracking, designed so patients keep using them.</p></div>
+ </div></div></div>
+ <div class="band" style="padding-top:0"><div class="wrap"><h2 class="rv">How we work with your doctors</h2><div class="proc rv">
+  <div><b>Discover</b><span>Your specialities, your patients and your goals</span></div><div><b>Plan</b><span>A monthly calendar of topics and formats</span></div><div><b>Doctor approval</b><span>Your doctors approve topics and scripts before we produce anything</span></div><div><b>Produce</b><span>3D animation, doctor-led films, voice and edit</span></div><div><b>Publish</b><span>Captions, posting and boosting support</span></div>
+ </div></div></div>
+ <div class="band" style="padding-top:0"><div class="wrap two"><h2 class="rv">Questions</h2><div class="faq rv">
+  <details open><summary>How do you keep the content accurate?</summary><p>Your doctors approve every topic and script before production.</p></details>
+  <details><summary>Does our doctor have to appear in the reels?</summary><p>No. A reel can be led by your doctor, or told entirely in 3D animation.</p></details>
+  <details><summary>Can the reels be in Telugu?</summary><p>Yes. Scripts and dialogue can be in Telugu, English or both.</p></details>
+  <details><summary>Can you build our website as well?</summary><p>Yes. Roy Design Studio designs and builds websites and apps, so your reels and your website come from one house.</p></details>
+ </div></div></div>
+ <div class="cta rv" style="border-color:var(--ac);background:radial-gradient(ellipse at 80% 0%,#10304d,#080b10 60%)"><h2>What should your patients understand first?</h2><p class="lede">Tell us the topic and we'll come back with a plan and a quote.</p><div class="row"><a class="btn" href="#contact" data-div="Not sure yet" data-ptype="Hospital or clinic">Enquire now</a><a class="btn ghost" href="https://wa.me/917981224850">WhatsApp</a></div></div>
+</section>
+
 <!-- ================= WORKS ================= -->
 <style>
 .phead{padding:140px max(5vw,16px) 30px;max-width:1240px;margin:0 auto}
@@ -548,7 +602,7 @@ footer{border-top:1px solid var(--line);padding:clamp(48px,6vw,80px) max(5vw,16p
 <footer>
  <div class="fgrid">
   <div><div class="fbig">ROY STUDIOS</div><p style="color:var(--mute);font-size:15px">An AI filmmaking, design and branding house in Hyderabad, Telangana. Hybrid filmmaking, AI feature films, mythological and historical cinema, LED stage worlds, websites, apps and brand content.</p></div>
-  <div><h4>Studios</h4><a href="#ai-studio">Roy AI Studio</a><a href="#design-studio">Roy Design Studio</a><a href="#branding-house">The Branding House</a><a href="#hybrid">Hybrid Filmmaking</a></div>
+  <div><h4>Studios</h4><a href="#ai-studio">Roy AI Studio</a><a href="#design-studio">Roy Design Studio</a><a href="#branding-house">The Branding House</a><a href="#hybrid">Hybrid Filmmaking</a><a href="#medical">Medical</a></div>
   <div><h4>House</h4><a href="#works">Works</a><a href="#pipeline">In development</a><a href="#about">About</a><a href="#clients">Clients</a></div>
   <div><h4>Contact</h4><a href="mailto:roy.aistdio@gmail.com">roy.aistdio@gmail.com</a><a href="tel:+917981224850">+91 79812 24850</a><a href="https://wa.me/917981224850">WhatsApp</a><a href="https://www.instagram.com/thebrandinghouse.co/">Instagram: @thebrandinghouse.co</a><a href="#contact">Enquiry form</a></div>
  </div>
@@ -781,10 +835,15 @@ Object.keys(DIV).forEach(k=>{const d=DIV[k],ws=VIS.filter(w=>w.d.includes(k));
  <div class="band" style="padding-top:0"><div class="wrap"><h2 class="rv">Packages</h2><div class="pk">${d.pk.map((p,i)=>`<div class="rv${i===1?' hi':''}"><h3>${p[0]}</h3><div class="pr">Price on request</div><div class="pn">${p[1]}</div><ul>${p[2].map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn" href="#contact" data-div="${d.name}">Ask for a quote</a></div>`).join('')}</div></div></div>
  <div class="band" style="padding-top:0"><div class="wrap two"><h2 class="rv">Questions</h2><div class="faq rv">${d.faq.map((f,i)=>`<details${i?'':' open'}><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('')}</div></div></div>
  <div class="cta rv" style="border-color:${d.ac}"><h2>Start with ${d.name}.</h2><p class="lede">Tell us about the project and we'll come back with a plan and a quote.</p><div class="row"><a class="btn" href="#contact" data-div="${d.name}" style="background:${d.ac};border-color:${d.ac}">Enquire now</a><a class="btn ghost" href="https://wa.me/917981224850">WhatsApp</a></div></div></div>`});
-function siteCards(){return ['roystudiosweb','harshy','pitchpaddle','boutique','uhp','royai'].map(i=>byId[i]).filter(w=>w&&w.pub&&w.site).map(w=>`<a class="site rv" href="${esc(w.site)}"><div class="bar"><i></i><i></i><i></i><span>${esc(w.site.replace(/^https?:\/\//,''))}</span></div><div class="shot">${(w.shot||med(w)[0])?`<img src="${w.shot||med(w)[0]}" alt="${esc(w.t)} homepage">`:''}</div><div class="t"><h3>${esc(w.t)}</h3><p>${esc(w.w.split(':')[0])}</p><span class="go">${w.app?'Open the app ↗':'Visit site ↗'}</span></div></a>`).join('')}
+function siteCards(ids=['roystudiosweb','harshy','pitchpaddle','boutique','uhp','royai']){return ids.map(i=>byId[i]).filter(w=>w&&w.pub&&w.site).map(w=>`<a class="site rv" href="${esc(w.site)}"><div class="bar"><i></i><i></i><i></i><span>${esc(w.site.replace(/^https?:\/\//,''))}</span></div><div class="shot">${(w.shot||med(w)[0])?`<img src="${w.shot||med(w)[0]}" alt="${esc(w.t)} homepage">`:''}</div><div class="t"><h3>${esc(w.t)}</h3><p>${esc(w.w.split(':')[0])}</p><span class="go">${w.app?'Open the app ↗':'Visit site ↗'}</span></div></a>`).join('')}
 function wcard(w){return `<a class="wcard rv" href="${w.direct?esc(w.site):'#work-'+w.id}"><div class="pic">${frames(wf(w,1))}${w.direct?'<span class="vid">● Website</span>':w.site?(w.app?'<span class="vid">● Live demo</span>':'<span class="vid">● Live site</span>'):w.yt?'<span class="vid">▶ Film</span>':w.ig?'<span class="vid">▶ Reel</span>':w.vids?'<span class="vid">▶ Films</span>':''}</div><h3>${esc(w.t)}</h3><div class="k">${esc(w.c.join(' · '))} · ${esc(w.s)}</div><div class="dots">${divTag(w)}</div></a>`}
 
 $('#sites').innerHTML=siteCards();
+/* Medical page: [video, still, title, kind, length] */
+const MED=[['videos/joy-reel-1.mp4#v','img/med-reel-1.jpg','Early pregnancy','3D medical animation','0:41'],['videos/joy-reel-2.mp4#v','img/med-reel-2.jpg','The doctor explains','Doctor-led education','0:32'],['videos/joy-reel-3.mp4#v','img/med-reel-3.jpg','Women’s health','3D medical animation','0:30'],['videos/joy-reel-4.mp4#v','img/med-reel-4.jpg','A Christmas message','Festival reel','0:52']];
+$('#medreels').innerHTML=MED.map(m=>`<a class="mreel rv" role="button" tabindex="0" data-vid="${m[0]}" aria-label="Play reel: ${esc(m[2])}"><span class="pic"><img src="${m[1]}" alt="" loading="lazy"><span class="go"></span><span class="len">${m[4]}</span></span><h3>${esc(m[2])}</h3><span class="k">${esc(m[3])}</span></a>`).join('');
+$('#medsites').innerHTML=siteCards(['harshy','uhp']);
+$('#medhero').insertAdjacentHTML('afterbegin',frames(['joy-3','med-reel-1','med-reel-3'].map((m,i)=>({k:'cell',s:i+3,f:i,p:'rose',l:'',img:'img/'+m+'.jpg'}))));
 $('#hybrk').innerHTML=(byId.rukmini&&byId.rukmini.ba||[]).map(([a,b,l])=>`<figure class="pair"><div><img src="${esc(a)}" alt="${esc(l)}, as shot on the white stage" loading="lazy"><span>On set</span></div><div><img src="${esc(b)}" alt="${esc(l)}, finished shot" loading="lazy"><span>Final</span></div><figcaption>${esc(l)}</figcaption></figure>`).join('');
 $('#hybworks').innerHTML=VIS.filter(w=>/hybrid/i.test(w.c.join(' ')+' '+(w.w||'')+' '+(w.t||''))).map(wcard).join('')+`<a class="wcard rv" role="button" tabindex="0" data-vid="https://youtu.be/vDHBOVaF9tk"><div class="pic">${frames([{k:'vr',s:1,f:0,p:'fire',l:'',img:'img/reel-1.jpg'},{k:'vr',s:2,f:1,p:'fire',l:'',img:'img/samalamma-1.jpg'}])}<span class="vid">▶ Film</span></div><h3>Roy Studios showreel</h3><div class="k">Hybrid filmmaking · AI films · Animation</div></a>`;
 /* ---------- WORKS FILTER ---------- */
@@ -849,6 +908,7 @@ const SEO={home:['Roy Studios | AI Film Production, Design and Branding in Hyder
 'design-studio':['Roy Design Studio | Website, App and Online Store Design in Hyderabad','Websites, online stores, mobile apps, UI/UX, visual identity and posters from Roy Design Studio, Hyderabad, Telangana.'],
 'branding-house':['The Branding House | Branding Agency and Reels Production in Hyderabad','Brand strategy, social media reels, ad films, healthcare and real-estate content packages and campaign content in Telangana.'],
 hybrid:['Hybrid Filmmaking | Real Locations, AI Worlds | Roy Studios','Shoot on real locations and rebuild the world and light in AI. Hybrid filmmaking by Roy AI Studio, Hyderabad.'],
+medical:['Medical Reels, Hospital Websites and Health Apps | Roy Studios','Medical 3D animation, doctor-led education reels, hospital websites and health apps from Roy Studios, Hyderabad.'],
 works:['Works | AI Films, Theatre, Reels and Websites | Roy Studios','Portfolio of AI films, mythological cinema, theatre LED backgrounds, reels, websites and apps by Roy Studios.'],
 pipeline:['In Development | Upcoming AI Feature Films | Roy Studios','Feature films and major AI projects in development at Roy Studios, open to co-production and distribution partners.'],
 about:['About | Harshavardhan Royal and Roy Studios','The story of Roy Studios and founder Harshavardhan Royal: director, actor, theatre artist and AI filmmaker from Telangana.'],
@@ -886,6 +946,7 @@ addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(!vbox.hidden){close
 /* links that preset the form / filters */
 document.addEventListener('click',e=>{const a=e.target.closest('a[data-div],a[data-filter]');if(!a)return;
  if(a.dataset.div){const s=$('#q-div');[...s.options].forEach(o=>{if(o.text===a.dataset.div)s.value=o.text})}
+ if(a.dataset.ptype)$('#q-type').value=a.dataset.ptype;
  if(a.dataset.filter){fD=a.dataset.filter;fC='All';renderF()}});
 $('#menu').addEventListener('click',()=>{const o=$('#links').classList.toggle('open');$('#menu').setAttribute('aria-expanded',String(o))});
 

@@ -381,9 +381,9 @@ p{margin:0 0 1em;max-width:66ch}
 .mreel img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s}
 .mreel:hover img{transform:scale(1.05)}
 .mreel .pic::after{content:"";position:absolute;inset:auto 0 0;height:45%;background:linear-gradient(transparent,rgba(7,7,10,.75))}
-.mreel .go{position:absolute;left:14px;bottom:14px;z-index:2;width:52px;height:52px;border-radius:50%;background:var(--ac);display:grid;place-items:center}
+.mreel .go{position:absolute;left:14px;top:14px;z-index:2;width:52px;height:52px;border-radius:50%;background:var(--ac);display:grid;place-items:center}
 .mreel .go::after{content:"";border-left:15px solid #07131f;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
-.mreel .len{position:absolute;right:14px;bottom:28px;z-index:2;font:700 14px/1 Manrope,sans-serif;color:#fff}
+.mreel .len{position:absolute;right:14px;bottom:16px;z-index:2;font:700 14px/1 Manrope,sans-serif;color:#fff}
 .mreel h3{font-size:20px;margin-top:14px}.mreel .k{color:var(--mute);font-size:14px;margin-top:4px;display:block}
 #medsites{grid-template-columns:repeat(2,minmax(0,1fr))}
 [data-r=medical] .site:hover{border-color:var(--ac)}[data-r=medical] .site .go{color:var(--ac)}
@@ -403,7 +403,7 @@ p{margin:0 0 1em;max-width:66ch}
   <div class="mreels" id="medreels"></div>
  </div></div>
  <div class="band" style="padding-top:0"><div class="wrap">
-  <div class="stackhd rv"><h2>Healthcare websites and apps</h2><p class="lede" style="margin:0">Designed and built by Roy Design Studio. Open either one.</p></div>
+  <div class="stackhd rv"><h2>Healthcare websites and apps</h2><p class="lede" style="margin:0">Designed and built by Roy Design Studio. UHP is our own app, now in development. Open either one.</p></div>
   <div class="sites" id="medsites"></div>
  </div></div>
  <div class="band" style="padding-top:0"><div class="wrap"><h2 class="rv">What we make for hospitals</h2><div class="svc rv">
@@ -843,7 +843,7 @@ $('#sites').innerHTML=siteCards();
 const MED=[['videos/joy-reel-1.mp4#v','img/med-reel-1.jpg','Early pregnancy','3D medical animation','0:41'],['videos/joy-reel-2.mp4#v','img/med-reel-2.jpg','The doctor explains','Doctor-led education','0:32'],['videos/joy-reel-3.mp4#v','img/med-reel-3.jpg','Women’s health','3D medical animation','0:30'],['videos/joy-reel-4.mp4#v','img/med-reel-4.jpg','A Christmas message','Festival reel','0:52']];
 $('#medreels').innerHTML=MED.map(m=>`<a class="mreel rv" role="button" tabindex="0" data-vid="${m[0]}" aria-label="Play reel: ${esc(m[2])}"><span class="pic"><img src="${m[1]}" alt="" loading="lazy"><span class="go"></span><span class="len">${m[4]}</span></span><h3>${esc(m[2])}</h3><span class="k">${esc(m[3])}</span></a>`).join('');
 $('#medsites').innerHTML=siteCards(['harshy','uhp']);
-$('#medhero').insertAdjacentHTML('afterbegin',frames(['joy-3','med-reel-1','med-reel-3'].map((m,i)=>({k:'cell',s:i+3,f:i,p:'rose',l:'',img:'img/'+m+'.jpg'}))));
+$('#medhero').insertAdjacentHTML('afterbegin',frames(['joy-3','med-hero','med-reel-3'].map((m,i)=>({k:'cell',s:i+3,f:i,p:'rose',l:'',img:'img/'+m+'.jpg'}))));
 $('#hybrk').innerHTML=(byId.rukmini&&byId.rukmini.ba||[]).map(([a,b,l])=>`<figure class="pair"><div><img src="${esc(a)}" alt="${esc(l)}, as shot on the white stage" loading="lazy"><span>On set</span></div><div><img src="${esc(b)}" alt="${esc(l)}, finished shot" loading="lazy"><span>Final</span></div><figcaption>${esc(l)}</figcaption></figure>`).join('');
 $('#hybworks').innerHTML=VIS.filter(w=>/hybrid/i.test(w.c.join(' ')+' '+(w.w||'')+' '+(w.t||''))).map(wcard).join('')+`<a class="wcard rv" role="button" tabindex="0" data-vid="https://youtu.be/vDHBOVaF9tk"><div class="pic">${frames([{k:'vr',s:1,f:0,p:'fire',l:'',img:'img/reel-1.jpg'},{k:'vr',s:2,f:1,p:'fire',l:'',img:'img/samalamma-1.jpg'}])}<span class="vid">▶ Film</span></div><h3>Roy Studios showreel</h3><div class="k">Hybrid filmmaking · AI films · Animation</div></a>`;
 /* ---------- WORKS FILTER ---------- */
